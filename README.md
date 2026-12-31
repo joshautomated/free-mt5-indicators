@@ -64,6 +64,14 @@ Things that differ between platforms, and how they are done here:
 - **Your own time on the chart.** It cannot change the time of the candles. A daily candle still begins when your broker says so.
 - **Profit on the chart.** It reads your trades and shows them. It opens, changes and closes nothing. Commission is not in the figure, because MetaTrader keeps it apart.
 
+## One more free file: a whole robot to test
+
+[![The free test of the STB Starter: one button, three years of gold](pictures/free-test.webp)](https://joshautomated.com/practice)
+
+The brain of our gold robot, on your own chart. Press one button and it runs through three years of your own broker's prices. Then press Core or Professional and see what the bigger editions add: the Nasdaq, S&P 500, Dow, DAX, GBPJPY and Bitcoin. It places no trades on your account.
+
+[Take the free test](https://joshautomated.com/practice). It is a closed file, not part of the MIT licence of the indicators above.
+
 ## Licence
 
 MIT. Use them, change them, pass them on.
